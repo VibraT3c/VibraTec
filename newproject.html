@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>VibraTec · Audífonos y tecnología · Ofertas de apertura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; color: #1e1e2f; line-height: 1.5; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); background-attachment: fixed; position: relative; }
+        body::before { content: ''; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(255, 255, 255, 0.92); z-index: -1; }
+        .container { width: 90%; max-width: 1200px; margin: 0 auto; position: relative; z-index: 1; }
+        
+        /* Header */
+        header { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1); position: sticky; top: 0; z-index: 100; border-bottom: 1px solid rgba(102, 126, 234, 0.2); }
+        .navbar { display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; }
+        .logo h1 { font-size: 1.8rem; font-weight: 700; background: linear-gradient(135deg, #667eea, #764ba2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .logo span { font-size: 0.9rem; font-weight: 400; color: #4a4a6a; display: block; line-height: 1.2; }
+        .nav-menu { display: flex; list-style: none; gap: 2rem; }
+        .nav-menu a { text-decoration: none; font-weight: 500; color: #1e1e2f; transition: color 0.2s; font-size: 1rem; cursor: pointer; }
+        .nav-menu a:hover { color: #764ba2; }
+        .hamburger { display: none; font-size: 1.8rem; cursor: pointer; color: #667eea; }
+        
+        /* Hero */
+        .hero { 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+            padding: 4rem 0; 
+            border-radius: 0 0 50px 50px;
+            margin-bottom: 2rem;
+            position: relative; 
+            overflow: hidden; 
+        }
+        .hero::after { 
+            content: ''; 
+            position: absolute; 
+            bottom: 0; 
+            left: 0; 
+            right: 0; 
+            height: 4px; 
+            background: linear-gradient(90deg, #fff, #f0f0f0, #fff); 
+        }
+        .hero-grid { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 3rem; 
+            align-items: center; 
+        }
+        .hero-content h2 { 
+            font-size: 2.8rem; 
+            font-weight: 700; 
+            line-height: 1.2; 
+            color: white; 
+            margin-bottom: 1.5rem; 
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2); 
+        }
+        .hero-content p { 
+            font-size: 1.2rem; 
+            color: white; 
+            margin-bottom: 2rem; 
+            max-width: 90%;
+            opacity: 0.9;
+        }
+        .btn { 
+            display: inline-block; 
+            background: white; 
+            color: #667eea; 
+            font-weight: 700; 
+            padding: 0.9rem 2rem; 
+            border-radius: 40px; 
+            text-decoration: none; 
+            transition: all 0.3s ease; 
+            border: none; 
+            cursor: pointer; 
+            font-size: 1rem; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2); 
+        }
+        .btn:hover { 
+            transform: translateY(-2px); 
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3); 
+        }
+        .btn-outline { 
+            background: transparent; 
+            color: white; 
+            border: 2px solid white; 
+            margin-left: 1rem; 
+            box-shadow: none; 
+        }
+        .btn-outline:hover { 
+            background: white; 
+            color: #667eea; 
+        }
+        .hero-stats { 
+            display: flex; 
+            gap: 2rem; 
+            margin-top: 2rem; 
+            flex-wrap: wrap;
+        }
+        .stat-item { 
+            display: flex; 
+            flex-direction: column; 
+            background: rgba(255,255,255,0.2); 
+            backdrop-filter: blur(5px); 
+            padding: 1rem 1.5rem; 
+            border-radius: 20px; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border: 1px solid rgba(255,255,255,0.3); 
+            text-align: center;
+        }
+        .stat-number { 
+            font-size: 2rem; 
+            font-weight: 700; 
+            color: white; 
+        }
+        .stat-label { 
+            font-size: 0.9rem; 
+            color: rgba(255,255,255,0.9); 
+        }
+        .hero-image { 
+            background: rgba(255, 255, 255, 0.1); 
+            backdrop-filter: blur(5px); 
+            height: 350px; 
+            border-radius: 30px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            color: white; 
+            font-size: 5rem; 
+            overflow: hidden; 
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3); 
+            border: 2px solid rgba(255,255,255,0.5); 
+        }
+        
+        /* Secciones generales */
+        .section { padding: 4rem 0; position: relative; }
+        .section-title { font-size: 2.5rem; font-weight: 700; margin-bottom: 1rem; text-align: center; position: relative; display: inline-block; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, #667eea, #764ba2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .section-title::after { content: ''; position: absolute; bottom: -10px; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, #667eea, #764ba2); border-radius: 3px; }
+        .section-subtitle { text-align: center; color: #4a4a6a; max-width: 700px; margin: 2rem auto 3rem auto; font-size: 1.2rem; }
+        
+        /* Páginas */
+        #inicio-page { display: block; }
+        #beneficios-page, #contacto-page, #pagos-page { 
+            display: none; 
+            padding: 2rem 0 4rem;
+        }
+        
+        /* ===== ETIQUETA DE OFERTA ===== */
+        .oferta-badge {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            background: linear-gradient(135deg, #ff8c00, #ff4500);
+            color: white;
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            z-index: 10;
+            box-shadow: 0 4px 15px rgba(255,69,0,0.3);
+            animation: parpadeo 2s infinite;
+        }
+        @keyframes parpadeo {
+            0% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.9; transform: scale(1.05); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+        
+        /* Banner de oferta especial */
+        .oferta-especial {
+            background: linear-gradient(135deg, #ff8c00, #ff4500);
+            color: white;
+            text-align: center;
+            padding: 0.8rem;
+            font-weight: 700;
+            font-size: 1rem;
+            animation: parpadeo 2s infinite;
+        }
+        
+        /* Productos en Inicio */
+        .productos-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 2rem; 
+            margin-top: 2rem; 
+        }
+        .producto-card { 
+            background: white; 
+            border-radius: 30px; 
+            overflow: hidden; 
+            box-shadow: 0 20px 30px -10px rgba(102,126,234,0.2); 
+            transition: all 0.3s ease; 
+            border: 1px solid rgba(102,126,234,0.2); 
+            position: relative;
+        }
+        .producto-card:hover { 
+            transform: translateY(-10px); 
+            box-shadow: 0 30px 40px -10px rgba(102,126,234,0.4); 
+        }
+        .producto-badge {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: linear-gradient(135deg, #ff6b6b, #ff8e8e);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.8rem;
+            z-index: 2;
+            box-shadow: 0 4px 10px rgba(255,107,107,0.3);
+        }
+        .producto-imagen { 
+            width: 100%; 
+            height: 250px; 
+            overflow: hidden; 
+            background: #f5f5f5; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+        }
+        .producto-imagen img { 
+            width: 100%; 
+            height: 100%; 
+            object-fit: contain; 
+            transition: transform 0.6s ease; 
+        }
+        .producto-card:hover .producto-imagen img { 
+            transform: scale(1.08); 
+        }
+        .producto-contenido { 
+            padding: 1.8rem; 
+        }
+        .producto-titulo { 
+            font-size: 1.6rem; 
+            font-weight: 700; 
+            color: #1e1e2f; 
+            margin-bottom: 0.5rem; 
+        }
+        .producto-precio { 
+            font-size: 2rem; 
+            font-weight: 700; 
+            color: #667eea; 
+            margin-bottom: 1rem; 
+        }
+        .producto-precio small {
+            font-size: 1rem;
+            font-weight: 400;
+            color: #999;
+            text-decoration: line-through;
+            margin-left: 0.5rem;
+        }
+        .producto-detalles { 
+            background: #f8f9ff; 
+            border-radius: 20px; 
+            padding: 1.2rem; 
+            margin: 1rem 0; 
+            font-size: 0.95rem; 
+        }
+        .producto-detalles p { 
+            margin: 0.3rem 0; 
+            display: flex; 
+            align-items: center; 
+            gap: 0.5rem; 
+        }
+        
+        /* ===== SECCIÓN DE COMBOS ===== */
+        .combos-destacados {
+            background: linear-gradient(135deg, #667eea15, #764ba215);
+            border-radius: 50px;
+            padding: 3rem 0;
+            margin: 3rem 0;
+        }
+        .combos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .combo-card {
+            background: white;
+            border-radius: 30px;
+            overflow: hidden;
+            box-shadow: 0 20px 30px -10px rgba(102,126,234,0.2);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(102,126,234,0.2);
+            position: relative;
+        }
+        .combo-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 40px -10px rgba(102,126,234,0.4);
+            border-color: #667eea;
+        }
+        .combo-tiempo-limitado {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            background: linear-gradient(135deg, #ff8c00, #ff4500);
+            color: white;
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            z-index: 10;
+            box-shadow: 0 4px 15px rgba(255,69,0,0.3);
+            animation: parpadeo 2s infinite;
+        }
+        .combo-imagenes {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            padding: 2rem 1rem;
+            background: linear-gradient(135deg, #f8f9ff, #ffffff);
+            border-bottom: 2px dashed #667eea40;
+            min-height: 180px;
+            flex-wrap: wrap;
+        }
+        .combo-imagen-item {
+            width: 100px;
+            height: 100px;
+            border-radius: 20px;
+            overflow: hidden;
+            background: white;
+            box-shadow: 0 10px 20px -5px rgba(102,126,234,0.3);
+            border: 2px solid white;
+            transition: transform 0.3s ease;
+        }
+        .combo-imagen-item:hover {
+            transform: scale(1.1);
+            z-index: 5;
+        }
+        .combo-imagen-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+        .combo-mas {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #667eea;
+        }
+        .combo-contenido {
+            padding: 2rem;
+        }
+        .combo-card h3 {
+            font-size: 1.8rem;
+            color: #1e1e2f;
+            margin-bottom: 0.5rem;
+        }
+        .combo-items {
+            list-style: none;
+            margin: 1rem 0;
+        }
+        .combo-items li {
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #4a4a6a;
+            font-size: 0.95rem;
+        }
+        .combo-items li::before {
+            content: '✓';
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        .combo-precio-box {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            margin: 1.5rem 0;
+            flex-wrap: wrap;
+        }
+        .combo-precio {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #667eea;
+        }
+        .combo-precio small {
+            font-size: 1.2rem;
+            color: #999;
+            text-decoration: line-through;
+            margin-left: 0.5rem;
+        }
+        .combo-ahorro {
+            background: #4caf50;
+            color: white;
+            padding: 0.3rem 1rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        
+        /* ===== PÁGINA DE MÉTODOS DE PAGO ===== */
+        .pagos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        .pago-card {
+            background: white;
+            border-radius: 40px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 25px 40px -15px rgba(102,126,234,0.25);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(102,126,234,0.15);
+        }
+        .pago-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 35px 50px -15px rgba(102,126,234,0.35);
+        }
+        .pago-icono {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+        .pago-card h3 {
+            font-size: 1.8rem;
+            color: #1e1e2f;
+            margin-bottom: 1rem;
+        }
+        .pago-card p {
+            color: #4a4a6a;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+        .pago-efectivo {
+            margin-top: 2rem;
+            background: white;
+            border-radius: 40px;
+            padding: 2rem;
+            text-align: center;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            border: 2px dashed #667eea;
+        }
+        .pago-efectivo h3 {
+            font-size: 1.8rem;
+            color: #1e1e2f;
+            margin-bottom: 1rem;
+        }
+        .ciudad-destacada {
+            color: #667eea;
+            font-weight: 700;
+            font-size: 1.3rem;
+        }
+        
+        /* Página Beneficios */
+        .beneficios-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin: 3rem 0;
+        }
+        .beneficio-item {
+            background: white;
+            border-radius: 40px;
+            overflow: hidden;
+            box-shadow: 0 25px 40px -15px rgba(102,126,234,0.25);
+            transition: all 0.4s ease;
+            border: 1px solid rgba(102,126,234,0.15);
+        }
+        .beneficio-item:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 35px 50px -15px rgba(102,126,234,0.35);
+        }
+        .beneficio-icon {
+            font-size: 3rem;
+            padding: 2rem 2rem 0;
+            text-align: center;
+            color: #667eea;
+        }
+        .beneficio-contenido {
+            padding: 2rem;
+            text-align: center;
+        }
+        .beneficio-contenido h3 {
+            color: #1e1e2f;
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        .beneficio-contenido p {
+            color: #4a4a6a;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+        
+        /* Página Contacto */
+        #contacto-page { 
+            background: linear-gradient(115deg, rgba(248, 249, 255, 0.95), rgba(248, 249, 255, 0.95)); 
+        }
+        .contacto-container {
+            max-width: 700px;
+            margin: 3rem auto;
+            background: white;
+            border-radius: 50px;
+            padding: 3rem;
+            box-shadow: 0 30px 50px -20px rgba(102,126,234,0.3);
+            border: 1px solid rgba(102,126,234,0.2);
+            text-align: center;
+        }
+        .contacto-container h3 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #1e1e2f;
+            margin-bottom: 1rem;
+        }
+        .contacto-buttons { 
+            display: flex; 
+            justify-content: center; 
+            gap: 1rem; 
+            flex-wrap: wrap; 
+            margin: 2rem 0; 
+        }
+        .contacto-button { 
+            display: inline-flex; 
+            align-items: center; 
+            gap: 0.8rem; 
+            padding: 1.2rem 2rem; 
+            border-radius: 60px; 
+            text-decoration: none; 
+            font-weight: 600; 
+            font-size: 1.1rem; 
+            transition: all 0.3s ease; 
+            border: none; 
+            cursor: pointer; 
+            margin: 0.5rem; 
+            color: white;
+        }
+        .contacto-button.whatsapp { background: linear-gradient(135deg, #25D366, #128C7E); }
+        .contacto-button.phone { background: linear-gradient(135deg, #667eea, #764ba2); }
+        .contacto-button:hover { 
+            transform: translateY(-5px) scale(1.05); 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2); 
+        }
+        
+        /* WhatsApp flotante */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 30px;
+            line-height: 60px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            z-index: 100;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+        }
+        
+        /* Botón volver al inicio */
+        .btn-volver {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            margin: 2rem auto;
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+        .btn-volver:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102,126,234,0.4);
+        }
+        
+        /* Footer */
+        footer { background: linear-gradient(135deg, #1e1e2f, #2a2a40); color: #a0a0c0; padding: 2rem 0; text-align: center; }
+        footer a { color: #a0a0c0; text-decoration: none; margin: 0 0.5rem; }
+        footer a:hover { color: white; }
+        footer .contactos { display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; margin-top: 1rem; }
+        
+        /* Responsive */
+        @media (max-width: 900px) {
+            .hero-grid { grid-template-columns: 1fr; }
+            .hero-content h2 { font-size: 2.2rem; }
+            .hamburger { display: flex; align-items: center; justify-content: center; }
+            .nav-menu { display: none; position: fixed; top: 80px; left: 0; width: 100%; background: white; flex-direction: column; padding: 2rem; gap: 1.5rem; z-index: 9999; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+            .nav-menu.active { display: flex; }
+            .beneficios-grid { grid-template-columns: 1fr; }
+            .contacto-buttons { flex-direction: column; }
+            .hero-stats { flex-direction: column; align-items: center; }
+            .btn-outline { margin-left: 0; margin-top: 1rem; }
+            .productos-grid { gap: 1.5rem; }
+            .combo-imagenes { flex-wrap: wrap; }
+            .combo-imagen-item { width: 80px; height: 80px; }
+            .pagos-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 480px) {
+            .producto-imagen { height: 200px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Banner superior de oferta -->
+    <div class="oferta-especial">
+        🎉 OFERTA DE APERTURA · PRECIOS POR TIEMPO LIMITADO · ¡APROVECHA! 🎉
+    </div>
+
+    <header>
+        <div class="container navbar">
+            <div class="logo">
+                <h1>VibraTec</h1>
+                <span>Audífonos y tecnología de calidad</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a onclick="mostrarInicio()">Inicio</a></li>
+                <li><a onclick="mostrarProductos()">Productos</a></li>
+                <li><a onclick="mostrarPagos()">💰 Medios de pago</a></li>
+                <li><a onclick="mostrarBeneficios()">Beneficios</a></li>
+                <li><a onclick="mostrarContacto()">Contacto</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                ☰
+            </div>
+        </div>
+    </header>
+
+    <!-- PÁGINA INICIO -->
+    <div id="inicio-page">
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <h2>🎧 ¡Abrimos nuestras puertas!</h2>
+                    <p>Ofertas especiales de lanzamiento · Precios por tiempo limitado · ¡No te los pierdas!</p>
+                    <div>
+                        <a onclick="mostrarContacto()" class="btn">Cotizar ahora</a>
+                        <a onclick="mostrarPagos()" class="btn btn-outline">Medios de pago</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">💪</span>
+                            <span class="stat-label">Comprometidos con tu satisfacción</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">💬</span>
+                            <span class="stat-label">Atención personalizada</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    🎧
+                </div>
+            </div>
+        </section>
+
+        <section id="productos-section" class="section">
+            <div class="container">
+                <h2 class="section-title">Nuestros Productos</h2>
+                <p class="section-subtitle">🔥 OFERTAS DE APERTURA · PRECIOS ESPECIALES POR TIEMPO LIMITADO 🔥</p>
+                
+                <div class="productos-grid">
+                    <!-- T900 Negro (foto1) -->
+                    <div class="producto-card">
+                        <div class="oferta-badge">🔥 Oferta apertura</div>
+                        <div class="producto-badge">Nuevo</div>
+                        <div class="producto-imagen">
+                            <img src="imagenes/foto1.jpeg" alt="T900 Negro">
+                        </div>
+                        <div class="producto-contenido">
+                            <h3 class="producto-titulo">T900 Ultra</h3>
+                            <div class="producto-precio">$44.900</div>
+                            <div class="producto-detalles">
+                                <p>⏱️ Duración: 20 horas (según uso)</p>
+                                <p>📱 Compatible iOS & Android</p>
+                                <p>❤️ Medición cardiaca</p>
+                                <p>👣 Conteo de pasos</p>
+                                <p>🔌 Incluye cargador</p>
+                                <p>🔋 2 a 3 días de carga</p>
+                                <p>⚫ Color: Negro</p>
+                            </div>
+                            <a onclick="mostrarContacto()" class="btn" style="display: inline-block; width: 100%; text-align: center;">¡Lo quiero!</a>
+                        </div>
+                    </div>
+
+                    <!-- LP40 Pro (foto2) -->
+                    <div class="producto-card">
+                        <div class="oferta-badge">🔥 Oferta apertura</div>
+                        <div class="producto-imagen">
+                            <img src="imagenes/foto2.jpeg" alt="LP40 Pro">
+                        </div>
+                        <div class="producto-contenido">
+                            <h3 class="producto-titulo">LP40 Pro</h3>
+                            <div style="display: flex; gap: 0.5rem; margin: 0.5rem 0;">
+                                <span style="background: #ffd1dc; width: 25px; height: 25px; border-radius: 50%; border: 2px solid #667eea;"></span>
+                                <span style="background: #e0b0ff; width: 25px; height: 25px; border-radius: 50%; border: 2px solid #667eea;"></span>
+                                <span style="background: #b0ffb0; width: 25px; height: 25px; border-radius: 50%; border: 2px solid #667eea;"></span>
+                                <span style="font-size: 0.9rem; color: #4a4a6a;">Rosa · Morado · Verde</span>
+                            </div>
+                            <div class="producto-precio">$39.900</div>
+                            <div class="producto-detalles">
+                                <p>📏 Alcance: 10m</p>
+                                <p>🗣️ Asistente de voz integrado</p>
+                                <p>🔇 Cancelación de ruido</p>
+                                <p>🔋 Estuche de carga</p>
+                                <p>⏱️ Tiempo música: 5 horas</p>
+                                <p>🎤 Micrófono incorporado</p>
+                                <p>💨 Resistente al polvo</p>
+                                <p>💧 Clasificación IPX5</p>
+                            </div>
+                            <a onclick="mostrarContacto()" class="btn" style="display: inline-block; width: 100%; text-align: center;">¡Lo quiero!</a>
+                        </div>
+                    </div>
+
+                    <!-- AirPods Pro 2 (foto3) -->
+                    <div class="producto-card">
+                        <div class="oferta-badge">🔥 Oferta apertura</div>
+                        <div class="producto-badge">Más vendido</div>
+                        <div class="producto-imagen">
+                            <img src="imagenes/foto3.jpeg" alt="AirPods Pro 2">
+                        </div>
+                        <div class="producto-contenido">
+                            <h3 class="producto-titulo">AirPods Pro 2</h3>
+                            <div class="producto-precio">$55.800</div>
+                            <div class="producto-detalles">
+                                <p>🔋 Capacidad estuche: 300 mAh</p>
+                                <p>🎧 Capacidad audífono: 35 mAh</p>
+                                <p>⏱️ 5 horas activos</p>
+                                <p>📶 Bluetooth v5.1</p>
+                                <p>🎵 Control de canciones</p>
+                                <p>🔊 Control de volumen</p>
+                                <p>🎤 Doble micrófono</p>
+                                <p>👆 Control Táctil</p>
+                                <p>📱 Android & iOS</p>
+                            </div>
+                            <a onclick="mostrarContacto()" class="btn" style="display: inline-block; width: 100%; text-align: center;">¡Lo quiero!</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SECCIÓN DE COMBOS CON FOTOS ===== -->
+        <section class="combos-destacados">
+            <div class="container">
+                <h2 class="section-title">🔥 Combos de Apertura</h2>
+                <p class="section-subtitle">Lleva más productos y ahorra · Ofertas por tiempo limitado</p>
+                
+                <div class="combos-grid">
+                    <!-- Combo 1: AirPods + Lenovo -->
+                    <div class="combo-card">
+                        <div class="combo-tiempo-limitado">🔥 Oferta apertura</div>
+                        <div class="combo-imagenes">
+                            <div class="combo-imagen-item">
+                                <img src="imagenes/foto3.jpeg" alt="AirPods">
+                            </div>
+                            <span class="combo-mas">+</span>
+                            <div class="combo-imagen-item">
+                                <img src="imagenes/foto2.jpeg" alt="Lenovo">
+                            </div>
+                        </div>
+                        <div class="combo-contenido">
+                            <h3>Combo #1</h3>
+                            <ul class="combo-items">
+                                <li>1 AirPods Pro 2</li>
+                                <li>1 Lenovo LP40 Pro (color a elegir)</li>
+                            </ul>
+                            <div class="combo-precio-box">
+                                <div class="combo-precio">
+                                    $80.800 <small>$95.700</small>
+                                </div>
+                                <span class="combo-ahorro">Ahorras $14.900</span>
+                            </div>
+                            <a onclick="mostrarContacto()" class="btn" style="width: 100%; text-align: center;">¡Aprovechar combo!</a>
+                        </div>
+                    </div>
+
+                    <!-- Combo 2: 2 Lenovo -->
+                    <div class="combo-card">
+                        <div class="combo-tiempo-limitado">🔥 Oferta apertura</div>
+                        <div class="combo-imagenes">
+                            <div class="combo-imagen-item">
+                                <img src="imagenes/foto2.jpeg" alt="Lenovo">
+                            </div>
+                            <span class="combo-mas">+</span>
+                            <div class="combo-imagen-item">
+                                <img src="imagenes/foto2.jpeg" alt="Lenovo">
+                            </div>
+                        </div>
+                        <div class="combo-contenido">
+                            <h3>Combo #2</h3>
+                            <ul class="combo-items">
+                                <li>2 Lenovo LP40 Pro (colores a elegir)</li>
+                            </ul>
+                            <div class="combo-precio-box">
+                                <div class="combo-precio">
+                                    $64.900 <small>$79.800</small>
+                                </div>
+                                <span class="combo-ahorro">Ahorras $14.900</span>
+                            </div>
+                            <a onclick="mostrarContacto()" class="btn" style="width: 100%; text-align: center;">¡Aprovechar combo!</a>
+                        </div>
+                    </div>
+
+                    <!-- Combo 3: 2 AirPods + 1 Lenovo -->
+                    <div class="combo-card">
+                        <div class="combo-tiempo-limitado">🔥 Oferta apertura</div>
+                        <div class="combo-imagenes">
+                            <div class="combo-imagen-item">
+                                <img src="imagenes/foto3.jpeg" alt="AirPods">
+                            </div>
+                            <span class="combo-mas">+</span>
+                            <div class="combo-imagen-item">
+                                <img src="imagenes/foto3.jpeg" alt="AirPods">
+                            </div>
+                            <span class="combo-mas">+</span>
+                            <div class="combo-imagen-item">
+                                <img src="imagenes/foto2.jpeg" alt="Lenovo">
+                            </div>
+                        </div>
+                        <div class="combo-contenido">
+                            <h3>Combo #3</h3>
+                            <ul class="combo-items">
+                                <li>2 AirPods Pro 2</li>
+                                <li>1 Lenovo LP40 Pro</li>
+                            </ul>
+                            <div class="combo-precio-box">
+                                <div class="combo-precio">
+                                    $121.700 <small>$151.500</small>
+                                </div>
+                                <span class="combo-ahorro">Ahorras $29.800</span>
+                            </div>
+                            <a onclick="mostrarContacto()" class="btn" style="width: 100%; text-align: center;">¡Aprovechar combo!</a>
+                        </div>
+                    </div>
+
+                    <!-- Combo 4: 2 AirPods -->
+                    <div class="combo-card">
+                        <div class="combo-tiempo-limitado">🔥 Oferta apertura</div>
+                        <div class="combo-imagenes">
+                            <div class="combo-imagen-item">
+                                <img src="imagenes/foto3.jpeg" alt="AirPods">
+                            </div>
+                            <span class="combo-mas">+</span>
+                            <div class="combo-imagen-item">
+                                <img src="imagenes/foto3.jpeg" alt="AirPods">
+                            </div>
+                        </div>
+                        <div class="combo-contenido">
+                            <h3>Combo #4</h3>
+                            <ul class="combo-items">
+                                <li>2 AirPods Pro 2</li>
+                            </ul>
+                            <div class="combo-precio-box">
+                                <div class="combo-precio">
+                                    $96.700 <small>$111.600</small>
+                                </div>
+                                <span class="combo-ahorro">Ahorras $14.900</span>
+                            </div>
+                            <a onclick="mostrarContacto()" class="btn" style="width: 100%; text-align: center;">¡Aprovechar combo!</a>
+                        </div>
+                    </div>
+
+                    <!-- Combo 5: AirPods + Lenovo + T900 -->
+                    <div class="combo-card">
+                        <div class="combo-tiempo-limitado">🔥 Oferta apertura</div>
+                        <div class="combo-imagenes">
+                            <div class="combo-imagen-item">
+                                <img src="imagenes/foto3.jpeg" alt="AirPods">
+                            </div>
+                            <span class="combo-mas">+</span>
+                            <div class="combo-imagen-item">
+                                <img src="imagenes/foto2.jpeg" alt="Lenovo">
+                            </div>
+                            <span class="combo-mas">+</span>
+                            <div class="combo-imagen-item">
+                                <img src="imagenes/foto1.jpeg" alt="T900">
+                            </div>
+                        </div>
+                        <div class="combo-contenido">
+                            <h3>Combo #5</h3>
+                            <ul class="combo-items">
+                                <li>1 AirPods Pro 2</li>
+                                <li>1 Lenovo LP40 Pro</li>
+                                <li>1 T900 Negro</li>
+                            </ul>
+                            <div class="combo-precio-box">
+                                <div class="combo-precio">
+                                    $106.700 <small>$140.600</small>
+                                </div>
+                                <span class="combo-ahorro">Ahorras $33.900</span>
+                            </div>
+                            <a onclick="mostrarContacto()" class="btn" style="width: 100%; text-align: center;">¡Aprovechar combo!</a>
+                        </div>
+                    </div>
+
+                    <!-- Combo 6: 2 T900 -->
+                    <div class="combo-card">
+                        <div class="combo-tiempo-limitado">🔥 Oferta apertura</div>
+                        <div class="combo-imagenes">
+                            <div class="combo-imagen-item">
+                                <img src="imagenes/foto1.jpeg" alt="T900">
+                            </div>
+                            <span class="combo-mas">+</span>
+                            <div class="combo-imagen-item">
+                                <img src="imagenes/foto1.jpeg" alt="T900">
+                            </div>
+                        </div>
+                        <div class="combo-contenido">
+                            <h3>Combo #6</h3>
+                            <ul class="combo-items">
+                                <li>2 T900 Negro</li>
+                            </ul>
+                            <div class="combo-precio-box">
+                                <div class="combo-precio">
+                                    $74.900 <small>$89.800</small>
+                                </div>
+                                <span class="combo-ahorro">Ahorras $14.900</span>
+                            </div>
+                            <a onclick="mostrarContacto()" class="btn" style="width: 100%; text-align: center;">¡Aprovechar combo!</a>
+                        </div>
+                    </div>
+
+                    <!-- Combo 7: Lenovo + T900 -->
+                    <div class="combo-card">
+                        <div class="combo-tiempo-limitado">🔥 Oferta apertura</div>
+                        <div class="combo-imagenes">
+                            <div class="combo-imagen-item">
+                                <img src="imagenes/foto2.jpeg" alt="Lenovo">
+                            </div>
+                            <span class="combo-mas">+</span>
+                            <div class="combo-imagen-item">
+                                <img src="imagenes/foto1.jpeg" alt="T900">
+                            </div>
+                        </div>
+                        <div class="combo-contenido">
+                            <h3>Combo #7</h3>
+                            <ul class="combo-items">
+                                <li>1 Lenovo LP40 Pro</li>
+                                <li>1 T900 Negro</li>
+                            </ul>
+                            <div class="combo-precio-box">
+                                <div class="combo-precio">
+                                    $69.900 <small>$84.800</small>
+                                </div>
+                                <span class="combo-ahorro">Ahorras $14.900</span>
+                            </div>
+                            <a onclick="mostrarContacto()" class="btn" style="width: 100%; text-align: center;">¡Aprovechar combo!</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="container">
+                <p>© 2026 VibraTec · Tecnología de calidad · Ofertas de apertura</p>
+                <div class="contactos">
+                    <span>📱 <a href="https://wa.me/573052468956">305 2468956</a></span>
+                    <span>📞 <a href="tel:+573052468956">305 2468956</a></span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- PÁGINA MÉTODOS DE PAGO -->
+    <div id="pagos-page" class="page-section">
+        <div class="container">
+            <h2 class="section-title">💰 Medios de Pago</h2>
+            <p class="section-subtitle">Aceptamos varios métodos para tu comodidad</p>
+            
+            <div class="pagos-grid">
+                <div class="pago-card">
+                    <div class="pago-icono">🏦</div>
+                    <h3>Nequi</h3>
+                    <p>Transferencia por Nequi al número <strong>305 2468956</strong></p>
+                    <p>¡Rápido y seguro!</p>
+                </div>
+                
+                <div class="pago-card">
+                    <div class="pago-icono">💳</div>
+                    <h3>Bre-B</h3>
+                    <p>Transferencia por Bre-B al número <strong>305 2468956</strong></p>
+                    <p>Transferencias inmediatas</p>
+                </div>
+            </div>
+            
+            <div class="pago-efectivo">
+                <div class="pago-icono" style="font-size: 3rem;">💵</div>
+                <h3>Efectivo</h3>
+                <p>📌 <strong>Solo disponible en la ciudad de Neiva</strong></p>
+                <p class="ciudad-destacada">📍 Neiva · Entrega personal</p>
+                <p>Paga en efectivo al recibir tu pedido (solo para entregas en Neiva)</p>
+            </div>
+            
+            <div style="text-align: center;">
+                <button onclick="mostrarInicio()" class="btn-volver">← Volver a la tienda</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PÁGINA BENEFICIOS -->
+    <div id="beneficios-page" class="page-section">
+        <div class="container">
+            <h2 class="section-title">Beneficios de comprar con nosotros</h2>
+            <p class="section-subtitle">Calidad y garantía en cada producto · Ofertas de apertura</p>
+            
+            <div class="beneficios-grid">
+                <div class="beneficio-item">
+                    <div class="beneficio-icon">✅</div>
+                    <div class="beneficio-contenido">
+                        <h3>Garantía de 6 meses</h3>
+                        <p>Todos nuestros productos cuentan con garantía directa del fabricante.</p>
+                    </div>
+                </div>
+                
+                <div class="beneficio-item">
+                    <div class="beneficio-icon">🚚</div>
+                    <div class="beneficio-contenido">
+                        <h3>Envíos a todo el país</h3>
+                        <p>Despachamos a cualquier ciudad de Colombia con empresas de confianza.</p>
+                    </div>
+                </div>
+                
+                <div class="beneficio-item">
+                    <div class="beneficio-icon">💳</div>
+                    <div class="beneficio-contenido">
+                        <h3>Pagos seguros</h3>
+                        <p>Aceptamos Nequi, Bre-B y efectivo (solo en Neiva).</p>
+                    </div>
+                </div>
+                
+                <div class="beneficio-item">
+                    <div class="beneficio-icon">🔥</div>
+                    <div class="beneficio-contenido">
+                        <h3>Ofertas de apertura</h3>
+                        <p>Precios especiales por tiempo limitado en todos nuestros productos.</p>
+                    </div>
+                </div>
+                
+                <div class="beneficio-item">
+                    <div class="beneficio-icon">🎧</div>
+                    <div class="beneficio-contenido">
+                        <h3>Productos 100% probados</h3>
+                        <p>Todos los productos son revisados antes de ser entregados.</p>
+                    </div>
+                </div>
+                
+                <div class="beneficio-item">
+                    <div class="beneficio-icon">💬</div>
+                    <div class="beneficio-contenido">
+                        <h3>Atención personalizada</h3>
+                        <p>Respondemos al instante por WhatsApp para resolver todas tus dudas.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center;">
+                <button onclick="mostrarInicio()" class="btn-volver">← Ver productos</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PÁGINA CONTACTO -->
+    <div id="contacto-page" class="page-section">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <p class="section-subtitle">Estamos listos para atenderte · Ofertas de apertura</p>
+            
+            <div class="contacto-container">
+                <h3>VibraTec</h3>
+                <p>🎉 Aprovecha nuestras ofertas de apertura 🎉</p>
+                <p>Cotiza tus productos favoritos</p>
+                
+                <div class="contacto-buttons">
+                    <a href="https://wa.me/573052468956?text=Hola%2C%20vengo%20de%20VibraTec%20web%20y%20quiero%20aprovechar%20las%20ofertas%20de%20apertura" class="contacto-button whatsapp" target="_blank">📱 WhatsApp: 305 2468956</a>
+                    <a href="tel:+573052468956" class="contacto-button phone">📞 Llamar ahora</a>
+                </div>
+            </div>
+            
+            <div style="text-align: center;">
+                <button onclick="mostrarInicio()" class="btn-volver">← Ver productos</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp flotante -->
+    <a href="https://wa.me/573052468956?text=Hola%2C%20vengo%20de%20VibraTec%20web%20y%20quiero%20aprovechar%20las%20ofertas%20de%20apertura" class="whatsapp-float" target="_blank">
+        💬
+    </a>
+
+    <!-- JavaScript -->
+    <script>
+        var hamburger = document.getElementById('hamburger');
+        var navMenu = document.getElementById('nav-menu');
+        
+        if (hamburger && navMenu) {
+            hamburger.onclick = function(e) {
+                e.preventDefault();
+                navMenu.classList.toggle('active');
+            };
+        }
+        
+        function mostrarInicio() {
+            document.getElementById('inicio-page').style.display = 'block';
+            document.getElementById('beneficios-page').style.display = 'none';
+            document.getElementById('contacto-page').style.display = 'none';
+            document.getElementById('pagos-page').style.display = 'none';
+            window.scrollTo(0, 0);
+            if (navMenu) navMenu.classList.remove('active');
+        }
+        
+        function mostrarProductos() {
+            document.getElementById('inicio-page').style.display = 'block';
+            document.getElementById('beneficios-page').style.display = 'none';
+            document.getElementById('contacto-page').style.display = 'none';
+            document.getElementById('pagos-page').style.display = 'none';
+            // Scroll suave a la sección de productos
+            const productosSection = document.getElementById('productos-section');
+            if (productosSection) {
+                productosSection.scrollIntoView({ behavior: 'smooth' });
+            }
+            if (navMenu) navMenu.classList.remove('active');
+        }
+        
+        function mostrarBeneficios() {
+            document.getElementById('inicio-page').style.display = 'none';
+            document.getElementById('beneficios-page').style.display = 'block';
+            document.getElementById('contacto-page').style.display = 'none';
+            document.getElementById('pagos-page').style.display = 'none';
+            window.scrollTo(0, 0);
+            if (navMenu) navMenu.classList.remove('active');
+        }
+        
+        function mostrarContacto() {
+            document.getElementById('inicio-page').style.display = 'none';
+            document.getElementById('beneficios-page').style.display = 'none';
+            document.getElementById('contacto-page').style.display = 'block';
+            document.getElementById('pagos-page').style.display = 'none';
+            window.scrollTo(0, 0);
+            if (navMenu) navMenu.classList.remove('active');
+        }
+        
+        function mostrarPagos() {
+            document.getElementById('inicio-page').style.display = 'none';
+            document.getElementById('beneficios-page').style.display = 'none';
+            document.getElementById('contacto-page').style.display = 'none';
+            document.getElementById('pagos-page').style.display = 'block';
+            window.scrollTo(0, 0);
+            if (navMenu) navMenu.classList.remove('active');
+        }
+        
+        window.addEventListener('load', function() {
+            mostrarInicio();
+        });
+    </script>
+</body>
+</html>
